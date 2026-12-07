@@ -1,0 +1,11 @@
+project: savantenvs/chsrc
+target: uv_toml
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/uv_toml/testsuite
+
+cmds:
+  - cmd: /mayhem/chsrc-cli uv @@
+    afl: true
+    timeout: 5

@@ -1,0 +1,11 @@
+project: savantenvs/chsrc
+target: cargo_config
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cargo_config/testsuite
+
+cmds:
+  - cmd: /mayhem/chsrc-cli cargo @@
+    afl: true
+    timeout: 5

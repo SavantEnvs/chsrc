@@ -1,0 +1,11 @@
+project: savantenvs/chsrc
+target: cli_argv
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cli_argv/testsuite
+
+cmds:
+  - cmd: /mayhem/chsrc-cli argv @@
+    afl: true
+    timeout: 5

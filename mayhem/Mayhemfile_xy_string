@@ -1,0 +1,11 @@
+project: savantenvs/chsrc
+target: xy_string
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/xy_string/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_xy_string
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,4 @@
+set
+-scope=project
+uv
+https://e.x/
